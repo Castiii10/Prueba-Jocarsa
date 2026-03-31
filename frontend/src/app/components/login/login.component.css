@@ -1,0 +1,123 @@
+:host {
+    display: block;
+    height: 100vh;
+}
+
+.login-layout {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Columna Izquierda: Imagen */
+.image-column {
+    width: 50%;
+    background-image: url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=80');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+}
+
+.image-overlay {
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    width: 100%;
+    padding: 4rem;
+    color: white;
+}
+
+.overlay-content h3 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    font-weight: 300;
+    margin-top: 0;
+}
+
+.overlay-content p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    margin: 0;
+}
+
+/* Columna Derecha: Formulario */
+.form-column {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+}
+
+.form-content {
+    width: 100%;
+    max-width: 450px;
+    padding: 2rem;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.app-title {
+    font-size: 3.5rem;
+    color: #22c55e; /* Green 500 equivalent */
+    margin: 0;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+}
+
+.subtitle {
+    margin-top: 0.5rem;
+    font-size: 1.1rem;
+    color: #64748b; /* Slate 500 */
+}
+
+/* Helpers manuales (por si no hay PrimeFlex) */
+.w-full { width: 100%; }
+.mb-4 { margin-bottom: 1.5rem; }
+.mb-5 { margin-bottom: 2rem; }
+.mt-5 { margin-top: 2rem; }
+.mr-2 { margin-right: 0.5rem; }
+.text-center { text-align: center; }
+.font-bold { font-weight: bold; }
+.no-underline { text-decoration: none; }
+.text-green-600 { color: #16a34a; }
+.text-500 { color: #64748b; }
+.text-600 { color: #475569; }
+.p-3 { padding: 1rem; }
+.border-round { border-radius: 8px; }
+
+.error-message {
+    background-color: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+    display: flex;
+    align-items: center;
+    font-size: 0.95rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .login-layout {
+        flex-direction: column;
+    }
+    .image-column {
+        display: none;
+    }
+    .form-column {
+        width: 100%;
+        background-color: #f8fafc;
+    }
+    .form-content {
+        background: white;
+        padding: 2rem;
+        border-radius: 1rem;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        margin: 1rem;
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
